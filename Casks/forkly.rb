@@ -1,9 +1,9 @@
 cask "forkly" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.72.10"
-  sha256 arm:   "7bcef0ac3f816bb609c2e1b71c6b30fba3b5ea16e11837eaaa19d09e6c9905f3",
-         intel: "6fc4c94e96c8ab146c5ac066d3b0407428a95fef5d5ce93d4e60b699cf5f135c"
+  version "0.72.11"
+  sha256 arm:   "7efb18f4115eb3108d3658f426ec46b57667959763fd1974dc687e28dc422143",
+         intel: "f643c8dd936df4ed7a15503394afc9992a29a55a0888d8b49c230777caaa6710"
 
   url "https://github.com/henrique-cabral-dev/forkly-updates/releases/download/v#{version}/forkly-#{version}-#{arch}.dmg"
   name "Forkly"
